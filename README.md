@@ -7,7 +7,7 @@ A supervised fine-tuning workflow for article summarization using Gemini and the
 
 ## Architecture
 
-[![Gemini fine-tuning architecture](docs/architecture.svg)](docs/architecture.svg)
+[![Gemini fine-tuning architecture](docs/portfolio/architecture.svg)](docs/portfolio/architecture.svg)
 
 - **Data preparation:** Convert article-summary pairs into Gemini-compatible JSONL and upload training and validation data to Cloud Storage.
 - **Model tuning:** Submit a supervised fine-tuning job for Gemini 3.5 Flash-Lite and retrieve the tuned model endpoint.
@@ -17,7 +17,7 @@ A supervised fine-tuning workflow for article summarization using Gemini and the
 ## Project Structure
 
 ```text
-├── docs/                 # Architecture diagram
+├── docs/portfolio/       # Portfolio architecture SVG
 ├── notebooks/            # Interactive workshop walkthrough
 ├── src/
 │   ├── prepare.py        # Dataset conversion and upload
